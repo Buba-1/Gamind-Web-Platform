@@ -1,0 +1,456 @@
+html{
+    font-size: 15px;
+}
+
+/* The css of mobile and general css starts from here */
+
+body{
+    margin:0px;
+    padding:0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: whitesmoke;
+}
+
+/* ************************** CSS OF THE NAV STARTS HERE, this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+#mininav{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: top;
+    background-color: rgba(0, 0, 0, 0.89);
+    transition: height 5s ease-out;
+}
+/* rgb(215, 44, 44)*/
+
+#mininav img{
+    max-width: 5%;
+    max-height: 30px;
+}
+
+#ul1{
+    display: none;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    color: white;
+}
+
+#ul1 li{
+    margin: 10px;
+}
+
+#ul1 li a{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: inherit;
+    font-size: 1.2em;
+  
+}
+
+#hamburger{
+    margin:20px 20px 20px 0px;
+
+}
+
+#largenav{
+    display: none;
+    background-color: rgba(0, 0, 0, 0.89);
+    }
+
+
+    @media (min-width:768px){
+
+    
+        #mininav{
+            display: none;
+        }
+    
+        #largenav{
+            display:flex;
+            justify-content: flex-end;
+            width: 100%;
+            min-height: 70px;
+            font-size: 0.8em;
+        }
+    
+        #largenave_ul{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            list-style: none;
+            color: whitesmoke;
+            margin-right: 20px;
+        }
+        
+        #largenave_ul a{
+            font-family: Arial, Helvetica, sans-serif;
+            text-decoration: none;
+            color: whitesmoke;
+        }
+
+    }
+
+
+
+    /* ************************** END OF CSS OF THE NAV , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+
+#section1{
+   height: 600px;
+    }
+
+
+#aboutdetails{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#aboutdetails2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.89);
+} 
+
+
+
+#content_div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: whitesmoke;
+}
+
+#body_div{
+    width:90%;
+}
+
+
+.abouttabb{
+    width: 90%;
+}
+
+#intro{
+    margin-left: 0%;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+#intro2{
+    color: rgba(250, 250, 250, 0.95);
+}
+
+.abouttabb p{
+    color: rgba(250, 250, 250, 0.85);
+}
+
+#span1{
+    color: rgb(255, 99, 71,0.95);
+}
+
+
+#motto{
+    font-size: 1.5em;
+    color: rgb(255, 99, 71,0.85);
+}
+
+#span2{
+    color: rgb(255, 99, 71,0.87);
+}
+
+/*******  Css for the image slider *******/
+
+#slide-div{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.slides{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 20px;
+
+}
+
+.slideimage{
+    max-width: 96%;
+    width: 96%;
+    border-radius: 10px;
+}
+.slideinfo{
+    max-width: 80%;
+    text-align: center;
+}
+
+
+@media (min-width:768px){
+
+#slide-div{
+    width: 40%;
+}
+
+.slides{
+    width:100%;
+}
+
+.slideimage{
+    max-width: 100%;
+    max-height: 100%;
+}
+
+
+}
+  
+/* ****** end of slider css *******/
+
+.span3{
+    color: tomato;
+}
+  
+
+#aboutus{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    color: rgba(0, 0, 0, 0.95);
+}
+
+.tabb{
+    width: 90%;
+    margin-top:40px;
+}
+
+.title{
+    color: rgba(0, 0, 0, 0.8);
+
+}
+
+.details{
+    color: rgba(0, 0, 0, 0.75);
+}
+
+
+
+/* ************************** START OF CSS OF THE FOOTER , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+
+footer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.89);
+    margin-top: 40px;
+    color: whitesmoke;
+}
+
+#footer-div1{
+    width: 90%;
+    margin-bottom: 100px;
+}
+.f-div1{
+    margin-top: 65px;
+}
+
+.f-div1 h1{
+    margin:0px;
+    margin-bottom: 5px;
+    padding:0px;
+}
+
+.f-div1 p{
+    margin-top:10px;
+    padding:0px;
+    max-width: 80%;
+    color: gainsboro;
+}
+
+#ul2{
+    list-style: none;
+
+}
+#ul2 li{
+    margin-top: 15px;
+    padding-left: 15px;;
+
+}
+a{
+    text-decoration: none;
+    font-size: 0.8em;
+    color: whitesmoke;
+}
+
+
+.icons-div{
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.contact-icon{
+    max-width: 25px;
+    max-height:25px;
+    margin: 5px;
+    padding: 0%;
+}
+
+.icons-div p{
+    font-size:1em;
+    margin: 0%;
+    padding: 0%;
+    margin-left: 10px;
+}
+
+
+/******lARGE SCREENS css of the footer *****/
+
+@media (min-width: 768px) and (max-width: 943px) {
+    /* Your CSS styles for this range */
+
+    #footer-div1{
+        font-size: 0.25em;
+    }
+
+  }
+
+@media (min-width:768px){
+
+#footer-div1{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    margin-top: 40px;
+    font-size: 0.7em;
+    margin-top: 40px;
+    margin-bottom: 170px;
+}
+
+.f-div1{
+    margin-left: 20px;
+    margin-right: 20px;
+    max-width: 25%;
+}
+
+.f-div1 h1{
+    margin-bottom: 20px;
+}
+
+}
+
+/******This css of the footer handles  *****/
+
+
+
+
+/* ************************** END OF CSS OF THE FOOTER , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+
+/* The css of the mobile ends here */
+
+
+
+/* The css of the Tablet starts from here */
+
+@media (min-width:768px){
+
+    html{
+        font-size: 20px;
+    }
+
+    .abouttabb{
+        width: 80%;
+    }
+    #intro{
+        font-size: 1.8em;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+
+    #span1{
+        font-size: 1.5em;
+    }
+
+    #intro2{
+        font-size: 2em;
+    }
+
+    #content_div{
+        width: 80%;
+        height: 600px;
+        flex-direction: row;
+    }
+
+
+    .abouttabb {
+        font-size: 1em;
+    }
+
+
+    .abouttabb p{
+        width: 100%;
+        font-size: 1em;
+    }
+
+    #body_div{
+        width:60%;
+    }
+
+    #motto{
+        font-size: 2.5em;
+    }
+
+    .tabb{
+        width: 60%;
+        margin-top:30px;
+    }
+
+    .title{
+        font-size: 1.5em;
+    }
+
+    .span3{
+        font-size: 1.5em;
+    }
+
+    .details{
+        font-size: 1em;
+    }
+
+    #section1{
+        font-size: 0.7em;
+    }
+
+    #aboutus{
+        font-size: 0.7em;
+        margin-top: 150px;
+        margin-bottom: 180px;
+    }
+
+
+
+    
+}

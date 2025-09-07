@@ -1,0 +1,335 @@
+html{
+    font-size: 12px;
+}
+
+/* The css of mobile and general css starts from here */
+
+body{
+    margin:0px;
+    padding:0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: whitesmoke;
+}
+
+
+
+
+/* ************************** CSS OF THE NAV STARTS HERE, this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+#mininav{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+    background-color: rgba(0, 0, 0, 0.89);
+    position: fixed;
+    top: 0px;
+}
+/* rgb(215, 44, 44)*/
+
+
+#mininav #b_anchor{
+    position: relative;
+    top: 13.5px;
+    left: 20px;
+}
+.home-button {
+    
+    border-radius: 25px; /* Set the border radius to 5 pixels */
+    padding: 7.5px 15px; /* Add some padding for better appearance */
+    background-color: #1c1c1b; /* Set a background color */
+    color: whitesmoke; /* Set the text color */
+    border: 1px solid whitesmoke; /* Remove the default button border */
+    cursor: pointer; /* Add a pointer cursor on hover */
+    transition: background-color 0.3s ease; /* Add a smooth transition for background color */
+}
+
+
+
+#mininav img{
+    max-width: 5%;
+    max-height: 30px;
+}
+
+#ul1{
+    display: none;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    color: white;
+}
+
+#ul1 li{
+    margin: 10px;
+}
+
+#ul1 li a{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: inherit;
+    font-size: 1.2em;
+  
+}
+
+#hamburger{
+    margin:20px 20px 20px 0px;
+
+}
+
+#largenav{
+    display: none;
+    background-color: rgba(0, 0, 0, 0.89);
+    }
+
+
+    @media (min-width:768px){
+
+    
+        #mininav{
+            display: none;
+        }
+    
+        #largenav{
+            display:flex;
+            justify-content: space-around;
+            width: 100%;
+            min-height: 70px;
+            font-size: 0.8em;
+            position: fixed;
+            top: 0px;
+        }
+
+        #largenav #b_anchor{
+            position: relative;
+            top: 17px;
+            left: 8%;
+        }
+        
+    
+        #largenave_ul{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            list-style: none;
+            color: whitesmoke;
+            margin-right: 20px;
+        }
+        
+        #largenave_ul a{
+            font-family: Arial, Helvetica, sans-serif;
+            text-decoration: none;
+            color: whitesmoke;
+        }
+
+    }
+
+
+
+    /* ************************** END OF CSS OF THE NAV , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+
+
+    
+    /* ************************** START OF CSS OF THE PAGE CONTENET , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+    #contentDiv{
+        margin-top: 70px;
+    }
+
+.containerA{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+}
+
+.minimalDivA{
+    width:90%;
+
+}
+
+.tittle{
+    font-size: ;
+    color: rgba(0, 0, 0, 0.75);
+
+}
+
+.span1{
+    color: rgb(255, 99, 71,0.95);
+
+}
+
+#pdfImage{
+    max-width:100%;
+    width: 100%;
+}
+
+
+@media (min-width:768px){
+
+    html{
+        font-size: 20px;
+    }
+
+    #contentDiv{
+       margin-top: 100px;
+       margin-bottom: 200px;
+    }
+
+
+    .containerA{
+        margin-top: 30px;
+        margin-bottom: 30px;
+        align-items: center;
+        justify-content: center;
+    
+    }
+
+    .minimalDivA{
+        width:60%;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    
+    .tittle{
+        font-size: 1em ;
+        color: rgba(0, 0, 0, 0.75);
+    
+    }
+    
+    .details{
+        font-size: 0.65em;
+        color: rgba(0, 0, 0, 0.8);
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+    }
+    
+    
+
+
+}
+
+
+    /* ************************** END OF CSS OF THE PAGE CONTENET , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+
+
+
+
+
+
+    /* ************************** START OF CSS OF THE FOOTER , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
+
+
+
+footer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.89);
+    margin-top: 40px;
+    color: whitesmoke;
+}
+
+#footer-div1{
+    width: 90%;
+    margin-bottom: 100px;
+}
+.f-div1{
+    margin-top: 65px;
+}
+
+.f-div1 h1{
+    margin:0px;
+    margin-bottom: 5px;
+    padding:0px;
+}
+
+.f-div1 p{
+    margin-top:10px;
+    padding:0px;
+    max-width: 80%;
+    color: gainsboro;
+}
+
+#ul2{
+    list-style: none;
+
+}
+#ul2 li{
+    margin-top: 15px;
+    padding-left: 15px;;
+
+}
+a{
+    text-decoration: none;
+    font-size: 1em;
+    color: whitesmoke;
+}
+
+
+.icons-div{
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.contact-icon{
+    max-width: 25px;
+    max-height:25px;
+    margin: 5px;
+    padding: 0%;
+}
+
+.icons-div p{
+    font-size:1.2em;
+    margin: 0%;
+    padding: 0%;
+    margin-left: 10px;
+}
+
+
+/******lARGE SCREENS css of the footer *****/
+
+@media (min-width:768px){
+
+#footer-div1{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    margin-top: 40px;
+    font-size: 0.7em;
+    margin-top: 40px;
+    margin-bottom: 170px;
+}
+
+.f-div1{
+    margin-left: 20px;
+    margin-right: 20px;
+    max-width: 25%;
+}
+
+.f-div1 h1{
+    margin-bottom: 20px;
+}
+
+
+
+}
+
+
+
+
+/* ************************** END OF CSS OF THE FOOTER , this CSS contains the code for mobile, tablet and computer version all in one place to make it easy to copy and paste it to other pages. **************************************/
